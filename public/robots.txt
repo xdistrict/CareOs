@@ -1,0 +1,11 @@
+# CareOS Clinical Operating System Robots Rules
+User-agent: *
+Allow: /
+
+# Private clinic dashboards, schemas, and EHR resources
+Disallow: /api/
+Disallow: /superadmin/
+Disallow: /audits/
+Disallow: /sandbox/
+
+Sitemap: https://careos-ehr.com/sitemap.xml

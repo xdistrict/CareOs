@@ -1,0 +1,6 @@
+{
+  "name": "CareOS",
+  "description": "The Operating System for Modern Healthcare. A minimal, professional, and fast Healthcare Practice Management Platform.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

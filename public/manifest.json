@@ -1,0 +1,19 @@
+{
+  "name": "CareOS - Modern Clinical Operating System",
+  "short_name": "CareOS",
+  "description": "Enterprise-grade smart practice management and Electronic Health Records (EHR) platform.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0f172a",
+  "theme_color": "#0284c7",
+  "orientation": "portrait",
+  "categories": ["medical", "productivity", "business"],
+  "icons": [
+    {
+      "src": "data:image/svg+xml,%3Csvg viewBox='0 0 100 100' fill='none' xmlns='http://www.w3.org/2000/svg'%3E%3Crect x='4' y='4' width='92' height='92' rx='28' fill='%23022C22' stroke='%2310B981' stroke-width='2.5'/%3E%3Cpath d='M28 66 C 42 52, 44 52, 58 38' stroke='%230D9488' stroke-width='5.5' stroke-linecap='round'/%3E%3Cpath d='M38 74 C 52 60, 44 42, 70 30' stroke='%2306B6D4' stroke-width='3.5' stroke-dasharray='4%203' stroke-linecap='round'/%3E%3Ccircle cx='49.5' cy='49.5' r='7.5' fill='%2322D3EE'/%3E%3Ccircle cx='49.5' cy='49.5' r='4.5' fill='%23FFFFFF'/%3E%3C/svg%3E",
+      "sizes": "192x192 512x512",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
